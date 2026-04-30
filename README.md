@@ -1,7 +1,5 @@
 # UTS Task Manager API
 
-Sistem manajemen tugas sederhana yang dibangun dengan Node.js, Express, dan PostgreSQL untuk memenuhi tugas UTS Pemrograman Web.
-
 ## Fitur
 - **CRUD Tasks**: Tambah, Lihat, Update, dan Hapus tugas.
 - **Swagger Documentation**: Dokumentasi API interaktif.
@@ -48,11 +46,6 @@ node setup_db.js
 Untuk mode pengembangan (dengan auto-reload):
 ```bash
 npm run dev
-```
-
-Atau untuk mode produksi:
-```bash
-npm start
 ```
 
 ## Dokumentasi API
